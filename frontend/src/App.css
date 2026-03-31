@@ -1,0 +1,24 @@
+.app {
+  text-align: center;
+}
+
+.app h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #1a1a1a;
+}
+
+.error {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.loading {
+  text-align: center;
+  color: #888;
+  margin-top: 2rem;
+}
